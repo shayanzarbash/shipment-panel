@@ -19,6 +19,8 @@
 
 # production
 /build
+/storybook-static
+/.storybook/settings.json
 
 # misc
 .DS_Store

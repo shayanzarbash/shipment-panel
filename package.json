@@ -6,20 +6,32 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "test": "node --test --require ./tests/setup/ts-register.cjs src/features/auth/model/authorization.test.cjs src/features/shipments/api/shipment-error-mapper.test.cjs src/features/shipments/model/shipment-filter-query.test.cjs src/features/shipments/realtime/shipment-realtime-engine.test.cjs tests/integration/shipment-workflows.test.cjs",
+    "test:e2e": "node tests/e2e/run-playwright.cjs"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.101.4",
+    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-virtual": "^3.14.8",
     "next": "16.2.12",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.83.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@storybook/addon-docs": "^10.5.5",
+    "@storybook/nextjs-vite": "^10.5.5",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
+    "storybook": "^10.5.5",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
